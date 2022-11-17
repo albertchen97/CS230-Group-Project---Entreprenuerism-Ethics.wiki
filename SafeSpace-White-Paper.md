@@ -1,3 +1,5 @@
+YouTube Presentation: https://youtu.be/Q-_UFVoVauU 
+
 # Item 1: Business Plan
 
 ## A. Company Name
