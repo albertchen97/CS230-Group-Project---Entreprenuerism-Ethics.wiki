@@ -48,7 +48,7 @@ CFO: Andrew Azuara
 
 Andrew Azuara is the current Chief Financial Officer and a member of the ethics board. As one of the many victims who had their data stolen during the Facebook-Cambridge Analytica incident, Andrew is determined to ensure that SafeSpace provides a quality service that ensures the privacy and security of its users. Having great risk management skills, he can overlook many areas of risk in the company, such as financial and security risks. Also, he is confident in his decision making which allows him to plan strategically and make level-headed insights based on an understanding and analysis of data. This allows Andrew to point SafeSpace in a direction that will benefit it the most. Andrew majored in Computer Science at California State University, East Bay which allows him to excel in his role.
 
-Ethics Board: Michael, Haoze, Chun Yin, Andrew
+Ethics Board: Sacha Lazimi, Will Cathcart, Mark Zuckerberg
 
 ### E. Strategy: for next 3 to 5 years.
 #### OKRs
